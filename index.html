@@ -1,0 +1,502 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Explore the universe through documentaries, discoveries and historic space missions."
+  >
+
+  <title>ORBIT — The Cosmos, Documented</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+        <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+
+    <a class="logo" href="#home">ORBIT<span>.</span></a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#universe">Explore</a>
+    <a href="#scientists">Scientists</a>
+    <a href="#missions">Missions</a>
+    <a href="#documentaries">Documentaries</a>
+</nav>
+
+
+    <a class="header-link" href="#documentaries">
+      View the archive <span>↗</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+        <div class="hero-slideshow">
+  <div class="hero-slides">
+    <div class="hero-slide slide-one"></div>
+    <div class="hero-slide slide-two"></div>
+    <div class="hero-slide slide-three"></div>
+    <div class="hero-slide slide-one"></div>
+  </div>
+  <div class="hero-dark-overlay"></div>
+</div>
+
+
+
+
+      <div class="hero-content">
+        <p class="eyebrow">A SPACE DOCUMENTARY ARCHIVE</p>
+
+        <h1>
+          The universe is larger than our imagination.
+        </h1>
+
+        <p class="hero-description">
+          Films, discoveries and missions that bring the distant
+          universe a little closer.
+        </p>
+
+        <a class="primary-link" href="#documentaries">
+          Explore documentaries <span>↗</span>
+        </a>
+
+        <p class="hero-note">
+          CURATED STORIES FROM BEYOND EARTH
+        </p>
+      </div>
+    </section>
+
+    
+    <section class="featured-story" id="featured">
+        <div class="featured-image">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1400&q=85"
+                alt="Earth viewed from space"
+                    loading="lazy">
+                    <span class="featured-number">ORBIT FEATURE / 001</span>
+         </div>
+
+        <div class="featured-content">
+            <p class="eyebrow">THIS WEEK'S FEATURE</p>
+
+            <h2>A pale blue dot in an endless universe.</h2>
+
+            <p class="featured-description">
+                From our small world to the edge of the observable universe,
+                explore the discoveries that changed how we see our place
+                in the cosmos.
+            </p>
+
+    <button
+      class="featured-watch"
+      id="featuredWatchButton"
+        type="button"
+        >
+            Explore the collection <span>↗</span>
+        </button>
+
+            <p class="featured-meta">SPACE · PERSPECTIVE · DISCOVERY</p>
+        </div>
+    </section>
+
+    
+<section class="universe-section" id="universe">
+  <div class="universe-heading">
+    <div>
+      <p class="eyebrow">A UNIVERSE OF POSSIBILITIES</p>
+      <h2>Where curiosity takes you.</h2>
+    </div>
+
+    <p class="universe-intro">
+      Every corner of the cosmos holds a different story.
+      Choose a world and begin exploring.
+    </p>
+  </div>
+
+  <div class="universe-grid">
+    <button class="universe-card universe-planets" data-explore-category="planets">
+      <span class="universe-index">01 / WORLDS</span>
+      <span class="universe-card-content">
+        <span class="universe-card-title">Other Worlds</span>
+        <span class="universe-card-description">Planets, moons and distant horizons.</span>
+      </span>
+      <span class="universe-arrow">↗</span>
+    </button>
+
+    <button class="universe-card universe-galaxies" data-explore-category="galaxies">
+      <span class="universe-index">02 / GALAXIES</span>
+      <span class="universe-card-content">
+        <span class="universe-card-title">Island Universes</span>
+        <span class="universe-card-description">Billions of stars, bound by gravity.</span>
+      </span>
+      <span class="universe-arrow">↗</span>
+    </button>
+
+    <button class="universe-card universe-missions" data-explore-category="missions">
+      <span class="universe-index">03 / EXPLORATION</span>
+      <span class="universe-card-content">
+        <span class="universe-card-title">Beyond Earth</span>
+        <span class="universe-card-description">The missions taking us further.</span>
+      </span>
+      <span class="universe-arrow">↗</span>
+    </button>
+
+    <button class="universe-card universe-blackholes" data-explore-category="black-holes">
+      <span class="universe-index">04 / THE UNKNOWN</span>
+      <span class="universe-card-content">
+        <span class="universe-card-title">Into Darkness</span>
+        <span class="universe-card-description">Black holes and the limits of physics.</span>
+      </span>
+      <span class="universe-arrow">↗</span>
+    </button>
+  </div>
+</section>
+
+
+<section class="scientists-section" id="scientists">
+  <div class="scientists-heading">
+    <div>
+      <p class="eyebrow">THE MINDS BEHIND THE MYSTERIES</p>
+      <h2>Curiosity changes<br />everything<span>.</span></h2>
+    </div>
+    <p class="scientists-intro">
+      Every discovery begins with someone willing to ask a
+      different question. Meet the minds who helped us see
+      the universe differently.
+    </p>
+  </div>
+
+  <div class="scientists-grid">
+    <article class="scientist-card scientist-featured">
+      <div class="scientist-image">
+        <img
+        
+
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Katherine_Johnson_1983.jpg?width=900"
+        alt="Katherine Johnson, pioneering NASA mathematician"
+          loading="lazy"
+        />
+        <span class="scientist-era">1918 — 2020</span>
+      </div>
+      <div class="scientist-info">
+        <p class="scientist-field">MATHEMATICS · SPACEFLIGHT</p>
+        <h3>Katherine Johnson</h3>
+        <p>
+          Her calculations helped guide America's first human
+          spaceflights and the journey to the Moon.
+        </p>
+        <a href="https://science.nasa.gov/people/katherine-johnson/"
+           target="_blank" rel="noopener noreferrer">
+          Discover her story <span>↗</span>
+        </a>
+      </div>
+    </article>
+
+    <article class="scientist-card">
+      <div class="scientist-image">
+        <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Jane_Rigby_2023.jpg?width=900"
+            alt="Jane Rigby, astrophysicist and James Webb Space Telescope scientist"
+          loading="lazy"
+        />
+        <span class="scientist-era">CONTEMPORARY</span>
+      </div>
+
+      <div class="scientist-info">
+        <p class="scientist-field">ASTROPHYSICS · DEEP SPACE</p>
+        <h3>Jane Rigby</h3>
+        <p>
+          She helps lead the science behind the James Webb
+          Space Telescope's exploration of the cosmos.
+        </p>
+        <a href="https://science.nasa.gov/people/webb-people-jane-rigby/"
+           target="_blank" rel="noopener noreferrer">
+          Discover her story <span>↗</span>
+        </a>
+      </div>
+
+    </article>
+
+    <article class="scientist-card">
+      <div class="scientist-image">
+        <img
+
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Kate_Rubins_EMU_Portrait.jpg?width=900"
+          alt="Kate Rubins, microbiologist and NASA astronaut"
+          loading="lazy"
+        />
+        <span class="scientist-era">CONTEMPORARY</span>
+      </div>
+      <div class="scientist-info">
+        <p class="scientist-field">MICROBIOLOGY · HUMAN SPACEFLIGHT</p>
+        <h3>Kate Rubins</h3>
+        <p>
+          A microbiologist and astronaut who became the first
+          person to sequence DNA in space.
+        </p>
+        <a href="https://science.nasa.gov/people/kate-rubins/"
+           target="_blank" rel="noopener noreferrer">
+          Discover her story <span>↗</span>
+        </a>
+      </div>
+    </article>
+  </div>
+
+  <div class="scientists-footer">
+    <span>PEOPLE WHO EXPAND OUR HORIZONS</span>
+    <span>PAST, PRESENT & BEYOND</span>
+  </div>
+</section>
+
+
+
+<section class="missions-section" id="missions">
+  <div class="missions-heading">
+    <div>
+      <p class="eyebrow">A HISTORY OF GOING FURTHER</p>
+      <h2>Missions that changed<br />everything<span>.</span></h2>
+    </div>
+    <p class="missions-intro">
+      A handful of journeys changed our understanding of the
+      universe forever. These are the moments that moved
+      exploration forward.
+    </p>
+  </div>
+
+  <div class="mission-timeline">
+
+    <article class="mission-entry">
+      <div class="mission-year">
+        <span>1969</span>
+        <span class="mission-dot"></span>
+      </div>
+      <div class="mission-image">
+        <img
+          src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/lunar-science/2023/09/as11-40-5873_orig-1.jpg"
+          alt="Earth seen from space"
+          loading="lazy"
+        />
+      </div>
+      <div class="mission-details">
+        <p class="eyebrow">01 / THE MOON</p>
+        <h3>A giant leap<br />for humankind.</h3>
+        <p>
+          Apollo 11 carried humans to the lunar surface for the
+          first time, turning a once-distant dream into history.
+        </p>
+        <a href="https://www.nasa.gov/mission/apollo-11/"
+           target="_blank" rel="noopener noreferrer">
+          Explore Apollo 11 <span>↗</span>
+        </a>
+      </div>
+    </article>
+
+    <article class="mission-entry">
+      <div class="mission-year">
+        <span>1977</span>
+        <span class="mission-dot"></span>
+      </div>
+      <div class="mission-image">
+        <img
+          
+        src="https://www.nasa.gov/wp-content/uploads/2023/05/jpegpia17462.width-1600.jpg?w=1024"
+          alt="A field of distant stars and galaxies"
+          loading="lazy"
+        />
+      </div>
+      <div class="mission-details">
+        <p class="eyebrow">02 / BEYOND THE SOLAR SYSTEM</p>
+        <h3>A message to<br />the stars.</h3>
+        <p>
+          Voyager 1 began a journey past the outer planets and
+          eventually entered interstellar space, carrying a
+          golden record from Earth.
+        </p>
+        <a href="https://science.nasa.gov/mission/voyager/voyager-1/"
+           target="_blank" rel="noopener noreferrer">
+          Explore Voyager 1 <span>↗</span>
+        </a>
+      </div>
+    </article>
+
+    <article class="mission-entry">
+      <div class="mission-year">
+        <span>1997</span>
+        <span class="mission-dot"></span>
+      </div>
+      <div class="mission-image">
+        <img
+            src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/downloadable_items/3/9/39752_PIA00611.jpg"
+          alt="The red planet Mars"
+          loading="lazy"
+        />
+      </div>
+      <div class="mission-details">
+        <p class="eyebrow">03 / THE RED PLANET</p>
+        <h3>Our first wheels<br />on Mars.</h3>
+        <p>
+          Mars Pathfinder delivered Sojourner, a small robotic
+          rover that helped show how future missions could
+          explore the Martian surface.
+        </p>
+        <a href="https://science.nasa.gov/mission/mars-pathfinder/"
+           target="_blank" rel="noopener noreferrer">
+          Explore Mars Pathfinder <span>↗</span>
+        </a>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="missions-endnote">
+    <span>THEN, NOW & WHAT COMES NEXT</span>
+    <span>THE JOURNEY CONTINUES <span class="endnote-star">✳</span></span>
+  </div>
+</section>
+
+
+
+
+
+    <section class="documentary-section" id="documentaries">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION / 001</p>
+          <h2>Stories beyond Earth.</h2>
+        </div>
+
+        <p class="section-description">
+          A closer look at the places, discoveries and questions
+          shaping our understanding of space.
+        </p>
+      </div>
+
+      <div class="toolbar" id="explore">
+        <label class="search-box">
+          <span class="search-label">Search</span>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Try Mars, galaxies..."
+            autocomplete="off"
+          >
+        </label>
+
+        <div class="category-filters" aria-label="Filter documentaries">
+          <button class="filter-btn active" data-category="all">All</button>
+          <button class="filter-btn" data-category="planets">Planets</button>
+          <button class="filter-btn" data-category="galaxies">Galaxies</button>
+          <button class="filter-btn" data-category="missions">Missions</button>
+          <button class="filter-btn" data-category="black-holes">Black holes</button>
+        </div>
+      </div>
+
+      
+        <div class="library-controls">
+            <div class="library-heading">
+                <p class="eyebrow">YOUR PERSONAL COLLECTION</p>
+                    <h3>Your library<span>.</span></h3>
+            </div>
+
+        <div class="library-tabs">
+            <button class="library-tab active" data-view="all">
+                All documentaries
+            </button>
+
+        <button class="library-tab" data-view="watchlist">
+            <span>♧</span> Watchlist
+                <span class="library-count" id="watchlistCount">0</span>
+        </button>
+
+        <button class="library-tab" data-view="favourites">
+            <span>♡</span> Favourites
+                <span class="library-count" id="favouritesCount">0</span>
+        </button>
+
+        
+        <button class="library-tab" data-view="recent">
+            <span>↺</span> Recently watched
+                <span class="library-count" id="recentCount">0</span>
+        </button>
+
+            </div>
+        </div>
+
+
+      <div class="documentary-grid" id="documentaryGrid"></div>
+
+      <p class="empty-message" id="emptyMessage" hidden>
+        No documentaries found. Try a different search.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo" href="#home">ORBIT<span>.</span></a>
+    <p>A small archive for the endlessly curious.</p>
+    <p>MADE FOR THOSE WHO LOOK UP.</p>
+  </footer>
+
+  <dialog id="videoDialog" aria-labelledby="videoTitle">
+    <div class="video-dialog-header">
+      <div>
+        <p class="eyebrow">NOW EXPLORING</p>
+        <h2 id="videoTitle">Documentary</h2>
+      </div>
+
+      <button id="closeDialog" class="close-dialog" type="button"
+        aria-label="Close video">
+        ✕
+      </button>
+    </div>
+
+    <div id="videoContainer" class="video-container"></div>
+
+    <p id="videoDescription" class="video-description"></p>
+  </dialog>
+
+
+  <!-- Sidebar Menu -->
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<aside class="sidebar" id="sidebar" aria-hidden="true">
+  <div class="sidebar-header">
+    <a href="#home" class="sidebar-logo">ORBIT<span>.</span></a>
+
+    <button class="sidebar-close" id="sidebarClose"
+            aria-label="Close navigation menu">
+      &times;
+    </button>
+  </div>
+
+  <p class="sidebar-label">NAVIGATION</p>
+
+  <nav class="sidebar-nav">
+    <a href="#home"><span>01</span> Home</a>
+    <a href="#universe"><span>02</span> Explore Universe</a>
+    <a href="#documentaries"><span>03</span> Documentaries</a>
+    <a href="#scientists"><span>04</span> Scientists</a>
+    <a href="#missions"><span>05</span> Missions</a>
+  </nav>
+
+  <div class="sidebar-footer">
+    <p>THE UNIVERSE, WITHIN REACH.</p>
+    <span>Explore beyond the known.</span>
+  </div>
+</aside>
+
+
+</body>
+</html>
